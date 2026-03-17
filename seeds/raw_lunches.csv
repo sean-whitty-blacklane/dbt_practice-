@@ -1,0 +1,4 @@
+lunch_id,lunch_name,is_vegetarian,contains_peanuts
+1,Ham Sandwich,false,false
+2,Garden Salad,true,true
+3,Pizza Slice,false,false

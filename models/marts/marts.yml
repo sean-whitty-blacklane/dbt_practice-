@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: dim_users  # This must match the filename exactly
+    description: "The final reporting table for user lunch preferences."
+    columns:
+      - name: user_id
+        description: "Primary key: The unique ID for each user (101-104)."
+        tests:
+          - not_null
+          - unique
+          - relationships:
+              to: ref('stg_users')
+              field: user_id
+
+      - name: favorite_meal
+        description: "The meal name ordered most frequently by the user."
+        tests:
+          - not_null

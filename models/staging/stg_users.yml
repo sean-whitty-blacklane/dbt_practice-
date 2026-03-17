@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_users
+    columns:
+      - name: lunch_id
+        tests:
+          - relationships:
+              to: ref('stg_lunches')
+              field: lunch_id,
+      - name: country_code
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['DE', 'AT', 'CH']
+              quote: true

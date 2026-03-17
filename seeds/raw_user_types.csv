@@ -1,0 +1,4 @@
+type_id,type_name,description
+1,Admin,Full Power
+2,Editor,Can edit stuff
+3,Viewer,Read only

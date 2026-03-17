@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: stg_lunches
+    columns:
+      - name: lunch_id
+        tests:
+          - unique
+          - not_null
+      - name: dietary_lifestyle
+        tests:
+          - accepted_values:
+              values: ['Vegetarian', 'Carnivore']

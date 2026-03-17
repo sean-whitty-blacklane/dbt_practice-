@@ -1,0 +1,5 @@
+user_id,name,type_id,is_active,created_at,lunch_id,country_code
+101,Jim,1,true,2023-01-01,1,DE
+102,Alice,2,true,2023-01-05,2,AT
+103,Bob,3,false,2023-01-10,3,CH
+104,Jason,1,true,2023-01-11,4,DE
